@@ -1,0 +1,7 @@
+Add transaction handling to Changelist list_editable processing.
+Description
+	
+It seems that changelist_view in Django admin is missing a transaction. Since the view may change data in database, it should be wrapped in a transaction to prevent unexpected states in case of errors.
+
+There are some potentially useful related hints here:
+So, this has never been wrapped in a transaction. See ​https://github.com/django/django/commit/7bc0878922 where it was added. Happy to accept as a New Feature to investigate adding that. (I can't immediately see any obvious blockers.)

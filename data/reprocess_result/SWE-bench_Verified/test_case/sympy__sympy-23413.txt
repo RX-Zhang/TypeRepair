@@ -1,0 +1,2 @@
+["test_hermite_normal"]
+["test_smith_normal", "test_smith_normal_deprecated"]

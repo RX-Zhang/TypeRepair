@@ -1,0 +1,15 @@
+def _init(self):
+    """
+        Initialize the label and offsetText instance values and
+        `label_position` / `offset_text_position`.
+        """
+    self.label.set(x=0.5, y=0, verticalalignment='top', horizontalalignment
+        ='center', transform=mtransforms.blended_transform_factory(self.
+        axes.transAxes, mtransforms.IdentityTransform()))
+    self.label_position = 'bottom'
+    self.offsetText.set(x=1, y=0, verticalalignment='top',
+        horizontalalignment='right', transform=mtransforms.
+        blended_transform_factory(self.axes.transAxes, mtransforms.
+        IdentityTransform()), fontsize=mpl.rcParams['xtick.labelsize'],
+        color=mpl.rcParams['xtick.color'])
+    self.offset_text_position = 'bottom'
